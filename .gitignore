@@ -1,0 +1,15 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore backup files
+app_bak_*.py
+core/utils_bak_*.py
+
+# Ignore temporary files from this tool
+findings.md
+progress.md
+task_plan.md
